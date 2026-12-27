@@ -1,0 +1,72 @@
+{
+  "name": "uk-private-healthcare-prices",
+  "title": "UK private healthcare prices by town",
+  "description": "Median published prices for seven private treatments and care services in the UK and 128 towns, read from providers' own websites in December 2026.",
+  "homepage": "https://github.com/philmcp/uk-private-healthcare-prices",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "Creative Commons Attribution 4.0"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "Sellframe Ltd",
+      "role": "publisher"
+    }
+  ],
+  "resources": [
+    {
+      "name": "uk-private-healthcare-prices",
+      "path": "uk-private-healthcare-prices.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "service",
+            "type": "string"
+          },
+          {
+            "name": "treatment",
+            "type": "string"
+          },
+          {
+            "name": "what_the_price_covers",
+            "type": "string"
+          },
+          {
+            "name": "area_type",
+            "type": "string"
+          },
+          {
+            "name": "area",
+            "type": "string"
+          },
+          {
+            "name": "nation",
+            "type": "string"
+          },
+          {
+            "name": "middle_price_gbp",
+            "type": "integer"
+          },
+          {
+            "name": "businesses",
+            "type": "integer"
+          },
+          {
+            "name": "oldest_check",
+            "type": "date"
+          },
+          {
+            "name": "page",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
